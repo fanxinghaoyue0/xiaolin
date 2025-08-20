@@ -1,0 +1,12 @@
+{
+  "name": "kobayashi-real-estate",
+  "version": "1.0.0",
+  "description": "Kobayashi Real Estate Official Website",
+  "main": "index.html",
+  "scripts": {
+    "serve": "npx http-server -p 8080"
+  },
+  "keywords": ["real-estate", "kobayashi", "property"],
+  "author": "Kobayashi Real Estate",
+  "license": "MIT"
+}

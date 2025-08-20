@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小林不动产 - 您信赖的房地产合作伙伴</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.svg" alt="小林不动产" id="logo-img">
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home" data-i18n="nav.home">首页</a></li>
+                        <li><a href="#about" data-i18n="nav.about">关于我们</a></li>
+                        <li><a href="#services" data-i18n="nav.services">服务项目</a></li>
+                        <li><a href="#properties" data-i18n="nav.properties">房产展示</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">联系我们</a></li>
+                    </ul>
+                </nav>
+                <div class="language-selector">
+                    <select id="language-select">
+                        <option value="zh">中文</option>
+                        <option value="en">English</option>
+                        <option value="ja">日本語</option>
+                    </select>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero.title">寻找您的理想家园</h1>
+            <p data-i18n="hero.subtitle">专业、诚信、高效的房地产服务</p>
+            <button class="cta-button" data-i18n="hero.cta">立即咨询</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-i18n="about.title">关于小林不动产</h2>
+            <p class="about-description" data-i18n="about.description">
+                小林不动产成立于2010年，是一家专注于高品质住宅和商业地产的综合性房地产公司。我们凭借专业的团队、丰富的经验和优质的服务，为客户提供全方位的房地产解决方案。
+            </p>
+            
+            <div class="values">
+                <h3 data-i18n="about.values.title">我们的价值观</h3>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <i class="fas fa-handshake"></i>
+                        <h4 data-i18n="about.values.integrity.title">诚信为本</h4>
+                        <p data-i18n="about.values.integrity.description">以诚待人，以信立业</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-award"></i>
+                        <h4 data-i18n="about.values.professional.title">专业服务</h4>
+                        <p data-i18n="about.values.professional.description">专业的团队，专业的服务</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-users"></i>
+                        <h4 data-i18n="about.values.customer.title">客户至上</h4>
+                        <p data-i18n="about.values.customer.description">以客户需求为中心</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-i18n="services.title">我们的服务</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-home"></i>
+                    <h3 data-i18n="services.buy.title">房产买卖</h3>
+                    <p data-i18n="services.buy.description">提供专业的房产买卖咨询和代理服务，帮助您找到理想的物业</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-key"></i>
+                    <h3 data-i18n="services.rent.title">房产租赁</h3>
+                    <p data-i18n="services.rent.description">为您寻找合适的租赁物业，提供全程租赁服务支持</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h3 data-i18n="services.investment.title">投资咨询</h3>
+                    <p data-i18n="services.investment.description">专业的房地产投资分析和咨询服务，助您做出明智的投资决策</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-building"></i>
+                    <h3 data-i18n="services.management.title">物业管理</h3>
+                    <p data-i18n="services.management.description">提供专业的物业管理服务，让您的资产保值增值</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties">
+        <div class="container">
+            <h2 data-i18n="properties.title">精选房源</h2>
+            <div class="properties-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600" alt="豪华别墅">
+                    </div>
+                    <div class="property-info">
+                        <h3>东京湾景豪华别墅</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> 东京都港区</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 <span data-i18n="properties.bedrooms">卧室</span></span>
+                            <span><i class="fas fa-bath"></i> 3 <span data-i18n="properties.bathrooms">浴室</span></span>
+                            <span><i class="fas fa-ruler-combined"></i> 280m²</span>
+                        </div>
+                        <p class="property-price">¥1.2亿</p>
+                    </div>
+                </div>
+                
+                <!-- Property Card 2 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600" alt="现代公寓">
+                    </div>
+                    <div class="property-info">
+                        <h3>新宿中心现代公寓</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> 东京都新宿区</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 <span data-i18n="properties.bedrooms">卧室</span></span>
+                            <span><i class="fas fa-bath"></i> 2 <span data-i18n="properties.bathrooms">浴室</span></span>
+                            <span><i class="fas fa-ruler-combined"></i> 85m²</span>
+                        </div>
+                        <p class="property-price">¥6,500万</p>
+                    </div>
+                </div>
+                
+                <!-- Property Card 3 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600" alt="家庭住宅">
+                    </div>
+                    <div class="property-info">
+                        <h3>世田谷温馨家庭住宅</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> 东京都世田谷区</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 <span data-i18n="properties.bedrooms">卧室</span></span>
+                            <span><i class="fas fa-bath"></i> 2 <span data-i18n="properties.bathrooms">浴室</span></span>
+                            <span><i class="fas fa-ruler-combined"></i> 120m²</span>
+                        </div>
+                        <p class="property-price">¥8,800万</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="view-all-button" data-i18n="properties.viewAll">查看所有房源</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-i18n="contact.title">联系我们</h2>
+            <p class="contact-subtitle" data-i18n="contact.subtitle">我们随时为您提供帮助</p>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name" data-i18n="contact.form.name">姓名</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email" data-i18n="contact.form.email">邮箱</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone">
+                            <label for="phone" data-i18n="contact.form.phone">电话</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message" data-i18n="contact.form.message">留言</label>
+                        </div>
+                        <button type="submit" class="submit-button" data-i18n="contact.form.submit">发送消息</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p data-i18n="contact.info.address">地址：东京都新宿区西新宿1-1-1</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p data-i18n="contact.info.phone">电话：+81 3-1234-5678</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p data-i18n="contact.info.email">邮箱：info@kobayashi-realestate.jp</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p data-i18n="contact.info.hours">营业时间：周一至周六 9:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <img src="images/logo.svg" alt="小林不动产" class="footer-logo">
+                    <p data-i18n="footer.rights">© 2024 小林不动产。保留所有权利。</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer.privacy">隐私政策</a>
+                    <a href="#" data-i18n="footer.terms">使用条款</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

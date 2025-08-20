@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects file
+# This file helps with URL handling
+
+# Redirect root to index.html (already default behavior)
+/   /index.html   200
+
+# Handle 404 errors
+/*  /index.html   404
